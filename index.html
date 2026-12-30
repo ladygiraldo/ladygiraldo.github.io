@@ -1,0 +1,1232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Lady Giraldo · Actress</title>
+<meta name="description" content="Acting portfolio of Lady Giraldo, bilingual actress in English and Spanish, Los Angeles local hire. Reel, headshots, credits, organic creator work and contact for casting and brands.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --ink:#0a0a0a; --muted:#5c5c5c; --line:#e3e3e0;
+  --soft:#f4f4f1; --black:#0a0a0a; --onblack:#ffffff; --onblack-muted:#b9b9b4;
+  --green:#0e4f43; --ongreen:#ffffff;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0c0c0c; --ink:#f5f5f2; --muted:#a9a9a4; --line:#262624;
+    --soft:#171716; --black:#f5f5f2; --onblack:#0a0a0a; --onblack-muted:#555550;
+    --green:#123f36; --ongreen:#f5f5f2;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Archivo",system-ui,-apple-system,sans-serif;
+  -webkit-font-smoothing:antialiased;line-height:1.5;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+a{color:inherit}
+img{display:block;max-width:100%}
+figure{margin:0}
+figcaption{color:var(--muted);font-weight:600;font-size:.88rem;padding:12px 2px 0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.serif{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:500}
+[hidden]{display:none!important}
+
+/* Nav */
+nav{
+  position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 90%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-in{display:flex;align-items:center;gap:14px;min-height:64px}
+.wordmark{font-weight:900;letter-spacing:-.02em;font-size:1.02rem;text-decoration:none;white-space:nowrap;padding:10px 0;margin-right:auto}
+.wordmark span{font-weight:500;color:var(--muted)}
+.nav-contact{
+  text-decoration:none;font-weight:700;font-size:.9rem;min-height:44px;
+  display:inline-flex;align-items:center;padding:10px 18px;border:1.5px solid var(--ink);border-radius:999px;
+}
+.nav-contact:hover{background:var(--ink);color:var(--bg)}
+.lang-toggle{
+  display:inline-flex;flex:none;border:1.5px solid var(--ink);border-radius:999px;padding:3px;gap:2px;background:var(--bg);
+}
+.lang-toggle button{
+  appearance:none;border:0;background:transparent;color:var(--muted);cursor:pointer;
+  font:inherit;font-size:.85rem;font-weight:800;padding:8px 14px;border-radius:999px;min-height:38px;
+}
+.lang-toggle button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.lang-toggle button:focus-visible,.tab:focus-visible,.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media(max-width:560px){
+  .wordmark span{display:none}
+  .nav-contact{display:none}
+  .lang-toggle button{padding:8px 11px}
+}
+
+/* Hero */
+.hero{padding:56px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.hero-role{font-size:.92rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin:0 0 20px}
+.hero-role .serif{text-transform:none;letter-spacing:0;font-size:1.3rem;font-weight:500}
+h1{
+  font-size:clamp(3.4rem,8.5vw,7rem);line-height:.9;letter-spacing:-.04em;
+  font-weight:900;margin:0;text-transform:uppercase;
+}
+h1 .serif{display:block;text-transform:none;letter-spacing:-.01em;font-size:.52em;line-height:1.1;margin-top:16px}
+.hero-lede{font-size:clamp(1.05rem,2vw,1.26rem);color:var(--muted);max-width:40ch;margin:26px 0 24px}
+.hero-lede strong{color:var(--ink)}
+.hero-proof{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 32px;padding:0;list-style:none}
+.hero-proof li{border:1.5px solid var(--line);border-radius:999px;padding:8px 15px;font-weight:700;font-size:.88rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:13px 25px;
+  border-radius:999px;font-weight:700;font-size:.98rem;text-decoration:none;cursor:pointer;
+  border:1.5px solid var(--ink);font-family:inherit;transition:opacity .15s ease,transform .15s ease;
+}
+.btn:active{transform:scale(.98)}
+.btn-solid{background:var(--ink);color:var(--bg)}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn:hover{opacity:.82}
+.hero-photos{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:1fr 1fr;gap:14px;position:relative}
+.hero-photos figure{overflow:hidden;border-radius:20px}
+.hero-photos .main{grid-row:1/3}
+.hero-photos img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.hero-photos .main img{aspect-ratio:4/5.1}
+.hero-photos .side img{aspect-ratio:4/2.42}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;background:var(--bg);color:var(--ink);
+  border-radius:14px;padding:12px 16px;box-shadow:0 12px 32px rgba(0,0,0,.18);
+}
+.hero-badge b{font-size:1.25rem;letter-spacing:-.02em;display:block;line-height:1.1}
+.hero-badge small{color:var(--muted);font-weight:600;font-size:.78rem}
+@media(max-width:880px){
+  .hero{padding-top:36px}
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+}
+
+/* Proof strip */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px}
+.strip-title{font-size:.82rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0;padding:24px 0 4px}
+.strip-in{display:grid;grid-template-columns:repeat(3,1fr)}
+.fact{padding:26px 22px;border-left:1px solid var(--line)}
+.fact:first-child{border-left:none;padding-left:0}
+.fact b{font-size:clamp(1.15rem,2.4vw,1.6rem);letter-spacing:-.03em;display:block;line-height:1.12}
+.fact span{color:var(--muted);font-size:.86rem;font-weight:600}
+@media(max-width:720px){
+  .strip{margin-top:40px}
+  .strip-in{grid-template-columns:1fr}
+  .fact{padding:18px 0;border-left:none;border-top:1px solid var(--line)}
+  .fact:first-child{border-top:none}
+}
+
+/* Tabs */
+.tabbar{
+  position:sticky;top:64px;z-index:30;
+  background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0}
+.tab{
+  appearance:none;cursor:pointer;font:inherit;font-weight:800;font-size:.95rem;
+  min-height:50px;padding:12px 18px;border-radius:999px;
+  border:1.5px solid var(--line);background:transparent;color:var(--muted);
+  display:inline-flex;align-items:center;gap:9px;
+}
+.tab .num{font-size:.78rem;font-weight:800;letter-spacing:.08em}
+.tab:hover{color:var(--ink);border-color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+@media(max-width:720px){
+  .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:14px 0}
+  .tab{justify-content:center;padding:11px 6px;font-size:.86rem;text-align:center;line-height:1.2}
+  .tab .num{display:none}
+  .tab-training{grid-column:span 2}
+}
+
+/* Panels */
+.panel{padding:64px 0 84px;scroll-margin-top:150px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin-bottom:38px;flex-wrap:wrap}
+.sec-kicker{font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+h2{font-size:clamp(2.2rem,5.5vw,3.7rem);letter-spacing:-.035em;line-height:1;font-weight:900;margin:0;text-transform:uppercase}
+h2 .serif{text-transform:none;font-size:.8em}
+.sec-note{color:var(--muted);font-weight:600;font-size:.98rem;max-width:42ch;margin:0}
+.sub-head{font-size:1.2rem;font-weight:800;letter-spacing:-.01em;margin:52px 0 8px}
+.sub-note{color:var(--muted);font-weight:600;margin:0 0 22px;max-width:62ch}
+
+/* Acting */
+.acting-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:36px;align-items:start}
+.reel-player{border-radius:24px;overflow:hidden;background:#000}
+.reel-player video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.reel-cap{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;margin:14px 2px 0;color:var(--muted);font-weight:600;font-size:.94rem}
+.reel-cap b{color:var(--ink)}
+.scene-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:36px;align-items:start;margin-top:56px}
+.scene-copy .sub-head{margin-top:0}
+.scene-copy p{color:var(--muted);margin:0 0 22px;max-width:44ch}
+@media(max-width:880px){.scene-grid{grid-template-columns:1fr}}
+.snapshot{border-top:1px solid var(--line)}
+.snapshot .row{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:16px 2px;border-bottom:1px solid var(--line)}
+.snapshot .row span{color:var(--muted);font-weight:700;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+.snapshot .row b{text-align:left;font-size:1rem}
+.why{border-top:1px solid var(--line);margin-top:8px}
+.why-item{display:grid;grid-template-columns:64px 1fr 1.2fr;gap:18px 28px;padding:28px 6px;border-bottom:1px solid var(--line);align-items:baseline}
+.why-item .num{font-weight:800;color:var(--muted)}
+.why-item h3{margin:0;font-size:clamp(1.3rem,2.8vw,1.8rem);letter-spacing:-.025em;font-weight:850;line-height:1.1}
+.why-item p{margin:0;color:var(--muted);font-size:1rem;max-width:52ch}
+.creds{border-top:1px solid var(--line);margin-top:8px}
+.cred{display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-align:left;padding:18px 2px;border-bottom:1px solid var(--line)}
+.cred b{font-size:1.02rem;text-align:left}
+.cred>span{color:var(--muted);font-weight:600;font-size:.9rem;text-align:left}
+.training-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:44px;align-items:start}
+.training-grid .creds{margin-top:0}
+.training-photo{max-width:420px}
+.training-bts{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:860px}
+.training-bts .photo-btn img{aspect-ratio:3/4}
+.training-bts .bts-la-acting img{object-position:32% center}
+.training-bts .bts-la-acting-camera img{object-position:center 22%}
+.training-photo .photo-btn img{aspect-ratio:4/5}
+@media(max-width:880px){.training-grid{grid-template-columns:1fr}.training-photo{max-width:340px}}
+.kiiek-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:860px}
+.kiiek-photos .photo-btn img{aspect-ratio:3/4}
+@media(max-width:560px){.kiiek-photos{grid-template-columns:1fr 1fr;gap:12px}}
+@media(max-width:880px){
+  .acting-grid{grid-template-columns:1fr}
+  .why-item{grid-template-columns:1fr}
+  .why-item .num{display:none}
+}
+
+/* Photos */
+.sub-head.flush{margin-top:0}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sessions{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.sessions .s-wide{grid-column:span 4}
+.sessions .s-back{grid-column:span 2}
+.sessions .s-full,.sessions .s-basics{grid-column:span 3}
+.stills{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.archive{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:860px}
+.bts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.photo-btn{
+  appearance:none;border:0;padding:0;background:none;cursor:pointer;width:100%;
+  font:inherit;text-align:left;color:inherit;position:relative;display:block;
+}
+.photo-btn img{width:100%;object-fit:cover;object-position:top center;border-radius:20px;transition:opacity .15s ease}
+.gallery .photo-btn img{aspect-ratio:2/3}
+.sessions .s-wide .photo-btn img{aspect-ratio:3/2}
+.sessions .s-back .photo-btn img{aspect-ratio:3/4;object-position:center 18%}
+.sessions .s-full .photo-btn img{aspect-ratio:4/5;object-fit:contain;background:#fff}
+.sessions .s-full .view{bottom:auto;top:14px}
+.sessions .s-basics .photo-btn img{aspect-ratio:2/3}
+.stills .photo-btn img{aspect-ratio:16/9.4}
+.archive .photo-btn img{aspect-ratio:2/3}
+.bts .photo-btn img{aspect-ratio:3/4}
+.bts .bts-kiiek-1 img{object-position:center 16%}
+.bts .bts-domestic img{object-position:center 28%}
+.bts .bts-la-acting img{object-position:32% center}
+.bts .bts-la-acting-camera img{object-position:center 22%}
+.photo-btn:hover img{opacity:.88}
+.photo-btn .view{
+  position:absolute;right:14px;bottom:14px;background:var(--bg);color:var(--ink);
+  font-size:.8rem;font-weight:800;padding:8px 14px;border-radius:999px;
+  box-shadow:0 8px 24px rgba(0,0,0,.2);
+}
+@media(max-width:700px){
+  .gallery{grid-template-columns:1fr 1fr}
+  .sessions{grid-template-columns:1fr 1fr}
+  .sessions .s-wide{grid-column:1/-1}
+  .sessions .s-back{grid-column:1/-1}
+  .sessions .s-back .photo-btn img{aspect-ratio:4/4.6;object-position:center 12%}
+  .sessions .s-full,.sessions .s-basics{grid-column:span 1}
+  .bts{grid-template-columns:1fr 1fr}
+}
+
+/* Credits */
+.project{
+  display:grid;grid-template-columns:.92fr 1.08fr;gap:0;
+  border:1px solid var(--line);border-radius:26px;overflow:hidden;margin-bottom:22px;
+}
+.project-visual{
+  min-height:380px;padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;
+}
+.project-visual.dark{background:var(--black);color:var(--onblack)}
+.project-visual.green{background:var(--green);color:var(--ongreen)}
+.project-visual .pv-top{display:flex;justify-content:space-between;gap:16px;font-weight:800;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.project-visual h3{margin:0;font-size:clamp(2.6rem,5.5vw,4.4rem);line-height:.95;letter-spacing:-.035em;font-weight:900;text-transform:uppercase}
+.project-visual h3 .serif{display:block;text-transform:none;font-size:.55em;margin-top:10px;letter-spacing:-.01em}
+.project-visual .pv-role{font-weight:700;font-size:1rem}
+.project-body{padding:36px;display:flex;flex-direction:column}
+.project-body .role-line{font-size:clamp(1.35rem,2.6vw,1.8rem);font-weight:850;letter-spacing:-.02em;margin:0 0 10px;line-height:1.15}
+.project-body .desc{color:var(--muted);margin:0 0 26px;max-width:52ch}
+.project-meta{border-top:1px solid var(--line);margin-bottom:28px}
+.project-meta .row{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;padding:14px 2px;border-bottom:1px solid var(--line)}
+.project-meta .row span{color:var(--muted);font-weight:700;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+.project-meta .row b{text-align:left}
+.project-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px}
+.project-photos.single{grid-template-columns:minmax(0,340px)}
+.project-photos .photo-btn img{aspect-ratio:3/4}
+.project-photos figcaption{font-size:.82rem;padding-top:9px}
+.project-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto;align-items:center}
+.project-actions .hint{color:var(--muted);font-weight:600;font-size:.9rem}
+@media(max-width:880px){
+  .project{grid-template-columns:1fr}
+  .project-visual{min-height:280px;padding:28px}
+  .project-body{padding:28px}
+}
+
+/* Creator */
+.creator-panel{background:var(--black);color:var(--onblack);border-radius:26px;padding:clamp(30px,5vw,54px)}
+.creator-top{display:flex;justify-content:space-between;gap:28px;align-items:end;flex-wrap:wrap;margin-bottom:20px}
+.creator-top h3{font-size:clamp(1.9rem,4.2vw,3rem);letter-spacing:-.03em;line-height:1.02;margin:0;font-weight:900;max-width:17ch}
+.creator-top h3 .serif{font-size:.85em}
+.creator-top p{color:var(--onblack-muted);font-weight:600;margin:0;max-width:40ch}
+.creator-fit{display:flex;flex-wrap:wrap;gap:9px;margin:26px 0 40px;padding:0;list-style:none}
+.creator-fit li{border:1.5px solid color-mix(in srgb,var(--onblack) 35%,transparent);border-radius:999px;padding:8px 15px;font-weight:700;font-size:.88rem}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid color-mix(in srgb,var(--onblack) 22%,transparent)}
+.metric{padding:28px 22px 4px;border-left:1px solid color-mix(in srgb,var(--onblack) 22%,transparent)}
+.metric:first-child{border-left:none;padding-left:0}
+.metric b{font-size:clamp(1.85rem,4.2vw,3.15rem);letter-spacing:-.045em;line-height:1;display:block}
+.metric span{color:var(--onblack-muted);font-size:.88rem;font-weight:700;display:block;margin-top:10px}
+.audience-source{color:var(--onblack-muted);font-size:.9rem;font-weight:600;margin:34px 0 0}
+.ugc-grid{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;margin-top:52px}
+.ugc-copy .sub-head{margin-top:0}
+.ugc-copy p{color:var(--muted);margin:0 0 22px;max-width:48ch}
+.ugc-player{width:min(320px,100%);border-radius:24px;overflow:hidden;background:#000}
+.ugc-player video{display:block;width:100%;aspect-ratio:540/940;background:#000}
+@media(max-width:720px){.ugc-grid{grid-template-columns:1fr}.ugc-player{width:min(300px,100%)}}
+@media(max-width:820px){
+  .metrics{grid-template-columns:1fr 1fr}
+  .metric{padding:24px 16px 8px}
+  .metric:nth-child(odd){border-left:none;padding-left:0}
+  .metric:nth-child(n+3){border-top:1px solid color-mix(in srgb,var(--onblack) 22%,transparent)}
+}
+
+/* Services */
+.service-list{border-top:1px solid var(--line)}
+.service{
+  display:grid;grid-template-columns:1fr 1.15fr auto;gap:18px 36px;align-items:center;
+  padding:34px 6px;border-bottom:1px solid var(--line);
+}
+.service h3{margin:0;font-size:clamp(1.45rem,3.2vw,2.15rem);letter-spacing:-.03em;line-height:1.05;font-weight:850}
+.service p{color:var(--muted);margin:0;font-size:1rem;max-width:48ch}
+.service a{
+  display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 22px;
+  border:1.5px solid var(--ink);border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap;
+}
+.service a:hover{background:var(--ink);color:var(--bg)}
+.services-note{color:var(--muted);font-size:.94rem;font-weight:600;margin:20px 2px 0}
+.services-note a{color:var(--ink)}
+@media(max-width:820px){
+  .service{grid-template-columns:1fr}
+  .service a{justify-self:start}
+}
+
+/* Contact */
+.contact-big{
+  font-size:clamp(2.7rem,8vw,6.2rem);font-weight:900;letter-spacing:-.04em;
+  line-height:.96;text-transform:uppercase;margin:0;
+}
+.contact-big .serif{display:block;text-transform:none;font-size:.58em;margin-top:8px}
+.contact-sub{color:var(--muted);font-weight:600;font-size:1rem;margin:24px 0 0;max-width:56ch}
+.contact-mail{
+  display:inline-block;font-size:clamp(1.05rem,3.4vw,1.7rem);font-weight:800;letter-spacing:-.02em;
+  margin:28px 0 30px;text-decoration:none;border-bottom:3px solid var(--ink);padding-bottom:3px;
+  overflow-wrap:anywhere;min-height:44px;
+}
+.socials{border-top:1px solid var(--line);margin-top:36px}
+.social{
+  display:flex;flex-direction:column;justify-content:center;gap:3px;align-items:flex-start;text-align:left;
+  border-bottom:1px solid var(--line);padding:22px 6px;text-decoration:none;min-height:76px;
+}
+.social:hover{background:var(--soft)}
+.social b{font-size:1.08rem;text-align:left}
+.social span{color:var(--muted);font-weight:600;font-size:.94rem;text-align:left}
+footer{border-top:1px solid var(--line);padding:26px 0 calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:.88rem;font-weight:600}
+
+/* Lightbox */
+.lightbox{
+  position:fixed;inset:0;z-index:80;background:rgba(5,5,5,.94);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:24px 18px calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+}
+.lightbox img{max-width:min(920px,100%);max-height:74vh;width:auto;height:auto;object-fit:contain;border-radius:16px}
+.lightbox-cap{color:#f5f5f2;font-weight:700;margin:18px 0 0;text-align:center}
+.lightbox-bar{display:flex;gap:10px;margin-top:18px}
+.lightbox-bar button{
+  appearance:none;cursor:pointer;font:inherit;font-weight:800;font-size:.92rem;
+  min-height:50px;padding:12px 22px;border-radius:999px;
+  border:1.5px solid rgba(255,255,255,.55);background:transparent;color:#fff;
+}
+.lightbox-bar button:hover{background:#fff;color:#0a0a0a}
+</style>
+</head>
+<body>
+
+<nav data-aria-en="Portfolio" data-aria-es="Portafolio" aria-label="Portfolio">
+  <div class="wrap nav-in">
+    <a class="wordmark" href="#top">Lady Giraldo <span data-en="· Actress" data-es="· Actriz">· Actress</span></a>
+    <a class="nav-contact" href="#contact" data-open-tab="contact" data-en="Contact" data-es="Contacto">Contact</a>
+    <div class="lang-toggle" role="group" data-aria-en="Choose language" data-aria-es="Elegir idioma" aria-label="Choose language">
+      <button type="button" data-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="es" aria-pressed="false">Español</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="hero-role" data-en="Bilingual actress &lt;span class=&quot;serif&quot;&gt;English and Spanish&lt;/span&gt;" data-es="Actriz bilingüe &lt;span class=&quot;serif&quot;&gt;inglés y español&lt;/span&gt;">Bilingual actress <span class="serif">English and Spanish</span></p>
+        <h1>Lady Giraldo <span class="serif" data-en="film, television and commercials." data-es="cine, televisión y comerciales.">film, television and commercials.</span></h1>
+        <p class="hero-lede" data-en="Based in Los Angeles and available as a &lt;strong&gt;local hire&lt;/strong&gt;, with screen credits and a 44 second reel." data-es="Con base en Los Ángeles y disponible como &lt;strong&gt;local hire&lt;/strong&gt;, con créditos en pantalla y un reel de 44 segundos.">Based in Los Angeles and available as a <strong>local hire</strong>, with screen credits and a 44 second reel.</p>
+        <ul class="hero-proof">
+          <li data-en="Performs in English and Spanish" data-es="Actúa en inglés y español">Performs in English and Spanish</li>
+          <li data-en="Los Angeles local hire" data-es="Local hire en Los Ángeles">Los Angeles local hire</li>
+          <li data-en="Film · TV · Commercials" data-es="Cine · TV · Comerciales">Film · TV · Commercials</li>
+          <li data-en="Organic content creator" data-es="Creadora de contenido orgánico">Organic content creator</li>
+        </ul>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-solid" data-open-tab="acting" data-play-reel="true"><span data-en="Watch the reel" data-es="Ver el reel">Watch the reel</span> <span aria-hidden="true">▶</span></button>
+          <button type="button" class="btn btn-ghost" data-open-tab="credits" data-en="View credits" data-es="Ver créditos">View credits</button>
+        </div>
+      </div>
+      <div class="hero-photos">
+        <figure class="main">
+          <img src="assets/a1.jpeg" data-alt-en="Lady Giraldo smiling in a white T-shirt" data-alt-es="Lady Giraldo sonriendo, con camiseta blanca" alt="Lady Giraldo smiling in a white T-shirt">
+        </figure>
+        <figure class="side">
+          <img src="assets/a2.jpeg" data-alt-en="Theatrical headshot of Lady Giraldo in a white T-shirt" data-alt-es="Headshot teatral de Lady Giraldo con camiseta blanca" alt="Theatrical headshot of Lady Giraldo in a white T-shirt">
+        </figure>
+        <figure class="side">
+          <img src="assets/a3.jpeg" data-alt-en="Commercial headshot of Lady Giraldo smiling in a green shirt over a white T-shirt" data-alt-es="Headshot comercial de Lady Giraldo sonriendo, con camisa verde sobre camiseta blanca" alt="Commercial headshot of Lady Giraldo smiling in a green shirt over a white T-shirt">
+        </figure>
+        <div class="hero-badge">
+          <b>EN / ES</b>
+          <small data-en="one actress, two languages" data-es="una actriz, dos idiomas">one actress, two languages</small>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="strip">
+    <div class="wrap">
+      <p class="strip-title" data-en="Selected work" data-es="Trabajo seleccionado">Selected work</p>
+      <div class="strip-in">
+        <div class="fact"><b>FOX Sports</b><span data-en="World Cup 2026 · On-camera speaking" data-es="Copa Mundial 2026 · Hablando en cámara">World Cup 2026 · On-camera speaking</span></div>
+        <div class="fact"><b>Henry Dances</b><span data-en="Park Onlooker · 2026" data-es="Park Onlooker · 2026">Park Onlooker · 2026</span></div>
+        <div class="fact"><b>Hermano</b><span data-en="Fernanda · Short film · 2025" data-es="Fernanda · Cortometraje · 2025">Fernanda · Short film · 2025</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="tabbar">
+  <div class="wrap">
+    <div class="tabs" role="tablist" data-aria-en="Portfolio sections" data-aria-es="Secciones del portafolio" aria-label="Portfolio sections">
+      <button type="button" class="tab" role="tab" id="tab-acting" aria-controls="panel-acting" aria-selected="true" data-tab="acting"><span class="num">01</span><span data-en="Acting" data-es="Actuación">Acting</span></button>
+      <button type="button" class="tab" role="tab" id="tab-photos" aria-controls="panel-photos" aria-selected="false" tabindex="-1" data-tab="photos"><span class="num">02</span><span data-en="Photos" data-es="Fotos">Photos</span></button>
+      <button type="button" class="tab" role="tab" id="tab-credits" aria-controls="panel-credits" aria-selected="false" tabindex="-1" data-tab="credits"><span class="num">03</span><span data-en="Credits" data-es="Créditos">Credits</span></button>
+      <button type="button" class="tab tab-training" role="tab" id="tab-training" aria-controls="panel-training" aria-selected="false" tabindex="-1" data-tab="training"><span class="num">04</span><span data-en="Training and credentials" data-es="Formación y credenciales">Training and credentials</span></button>
+      <button type="button" class="tab" role="tab" id="tab-creator" aria-controls="panel-creator" aria-selected="false" tabindex="-1" data-tab="creator"><span class="num">05</span><span data-en="Creator" data-es="Creadora">Creator</span></button>
+      <button type="button" class="tab" role="tab" id="tab-services" aria-controls="panel-services" aria-selected="false" tabindex="-1" data-tab="services"><span class="num">06</span><span data-en="Services" data-es="Servicios">Services</span></button>
+      <button type="button" class="tab" role="tab" id="tab-contact" aria-controls="panel-contact" aria-selected="false" tabindex="-1" data-tab="contact"><span class="num">07</span><span data-en="Contact" data-es="Contacto">Contact</span></button>
+    </div>
+  </div>
+</div>
+
+<main>
+<section class="panel" id="panel-acting" role="tabpanel" aria-labelledby="tab-acting" tabindex="0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">01</p>
+        <h2 data-en="Acting &lt;span class=&quot;serif&quot;&gt;reel first&lt;/span&gt;" data-es="Actuación &lt;span class=&quot;serif&quot;&gt;primero el reel&lt;/span&gt;">Acting <span class="serif">reel first</span></h2>
+      </div>
+      <p class="sec-note" data-en="44 seconds on camera. It opens on Lady, with her scene partner kept in for context: range, presence and truth, before anything else." data-es="44 segundos en cámara. Abre con Lady, con su compañera de escena para dar contexto: rango, presencia y verdad, antes que cualquier otra cosa.">44 seconds on camera. It opens on Lady, with her scene partner kept in for context: range, presence and truth, before anything else.</p>
+    </div>
+    <div class="acting-grid">
+      <div>
+        <div class="reel-player">
+          <video id="reel-video" controls playsinline preload="metadata" poster="assets/a4.jpeg" data-aria-en="Lady Giraldo acting reel" data-aria-es="Reel de actuación de Lady Giraldo" aria-label="Lady Giraldo acting reel">
+            <source src="assets/a5.octet-stream" type="video/mp4">
+            <span data-en="Your browser cannot play this video. Email me at ladygiraldo.actress@gmail.com and I will send it to you." data-es="Tu navegador no puede reproducir este video. Escríbeme a ladygiraldo.actress@gmail.com y te lo envío.">Your browser cannot play this video. Email me at ladygiraldo.actress@gmail.com and I will send it to you.</span>
+          </video>
+        </div>
+        <p class="reel-cap"><b data-en="Acting reel" data-es="Reel de actuación">Acting reel</b><span data-en="44 seconds · plays here" data-es="44 segundos · se ve aquí mismo">44 seconds · plays here</span></p>
+      </div>
+      <div class="snapshot" data-aria-en="Casting snapshot" data-aria-es="Ficha para casting" aria-label="Casting snapshot">
+        <div class="row"><span data-en="Base" data-es="Base">Base</span><b data-en="Los Angeles, local hire" data-es="Los Ángeles, local hire">Los Angeles, local hire</b></div>
+        <div class="row"><span data-en="Languages" data-es="Idiomas">Languages</span><b data-en="English and Spanish" data-es="Inglés y español">English and Spanish</b></div>
+        <div class="row"><span data-en="Work" data-es="Trabajo">Work</span><b data-en="Film, television, commercials, theatre" data-es="Cine, televisión, comerciales, teatro">Film, television, commercials, theatre</b></div>
+        <div class="row"><span data-en="Skills" data-es="Habilidades">Skills</span><b><a href="https://www.instagram.com/reel/C2_OV8ULAHl/" target="_blank" rel="noopener noreferrer"><span data-en="Dance, intermediate (heels)" data-es="Baile, intermedio (heels)">Dance, intermediate (heels)</span> ↗</a></b></div>
+      </div>
+    </div>
+
+    <div class="scene-grid">
+      <div>
+        <div class="reel-player">
+          <video id="ariana-video" controls playsinline preload="metadata" poster="assets/a6.jpeg" data-aria-en="English scene: Ariana, Lady Giraldo" data-aria-es="Escena en inglés: Ariana, Lady Giraldo" aria-label="English scene: Ariana, Lady Giraldo">
+            <source src="assets/a7.octet-stream" type="video/mp4">
+            <span data-en="Your browser cannot play this video. Email me at ladygiraldo.actress@gmail.com and I will send it to you." data-es="Tu navegador no puede reproducir este video. Escríbeme a ladygiraldo.actress@gmail.com y te lo envío.">Your browser cannot play this video. Email me at ladygiraldo.actress@gmail.com and I will send it to you.</span>
+          </video>
+        </div>
+        <p class="reel-cap"><b data-en="English scene: Ariana" data-es="Escena en inglés: Ariana">English scene: Ariana</b><span data-en="74 seconds · plays here" data-es="74 segundos · se ve aquí mismo">74 seconds · plays here</span></p>
+      </div>
+      <div class="scene-copy">
+        <h3 class="sub-head" data-en="English scene: Ariana" data-es="Escena en inglés: Ariana">English scene: Ariana</h3>
+        <p data-en="A dramatic scene in English, to hear her accent and see more of her work on camera beyond the reel." data-es="Una escena dramática en inglés, para escuchar su acento y ver más de su trabajo en cámara más allá del reel.">A dramatic scene in English, to hear her accent and see more of her work on camera beyond the reel.</p>
+        <div class="snapshot">
+          <div class="row"><span data-en="Language" data-es="Idioma">Language</span><b data-en="English" data-es="Inglés">English</b></div>
+          <div class="row"><span data-en="Length" data-es="Duración">Length</span><b data-en="74 seconds" data-es="74 segundos">74 seconds</b></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub-head" data-en="Why cast her?" data-es="¿Por qué contratarla?">Why cast her?</h3>
+    <p class="sub-note" data-en="One booking. Three wins: a casting director gets range, a producer gets reliability, and a brand gets a face audiences remember." data-es="Una contratación. Tres ganancias: un director de casting gana rango, un productor gana confiabilidad y una marca gana una cara que la audiencia recuerda.">One booking. Three wins: a casting director gets range, a producer gets reliability, and a brand gets a face audiences remember.</p>
+    <div class="why">
+      <div class="why-item">
+        <span class="num">01</span>
+        <h3 data-en="Two languages, one performance" data-es="Dos idiomas, una actuación">Two languages, one performance</h3>
+        <p data-en="She performs in English and in Spanish, so one hire covers both versions of a scene, a spot or a campaign." data-es="Actúa en inglés y en español, así una sola contratación cubre las dos versiones de una escena, un comercial o una campaña.">She performs in English and in Spanish, so one hire covers both versions of a scene, a spot or a campaign.</p>
+      </div>
+      <div class="why-item">
+        <span class="num">02</span>
+        <h3 data-en="Range you can see" data-es="Rango que se ve">Range you can see</h3>
+        <p data-en="The reel moves from vulnerable to direct to intense. The Photos tab shows the same range in stills, next to her headshots." data-es="El reel va de lo vulnerable a lo directo y lo intenso. La pestaña Fotos muestra ese mismo rango en imágenes, junto a sus headshots.">The reel moves from vulnerable to direct to intense. The Photos tab shows the same range in stills, next to her headshots.</p>
+      </div>
+      <div class="why-item">
+        <span class="num">03</span>
+        <h3 data-en="Camera ready, community included" data-es="Lista para cámara, con comunidad">Camera ready, community included</h3>
+        <p data-en="At ease on stage and on set, comfortable with beauty and commercial work, and followed by a real community she built from zero." data-es="Cómoda en escenario y en set, a gusto en belleza y publicidad, y seguida por una comunidad real que creó desde cero.">At ease on stage and on set, comfortable with beauty and commercial work, and followed by a real community she built from zero.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="panel" id="panel-photos" role="tabpanel" aria-labelledby="tab-photos" tabindex="0" hidden>
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">02</p>
+        <h2 data-en="Photos &lt;span class=&quot;serif&quot;&gt;tap to enlarge&lt;/span&gt;" data-es="Fotos &lt;span class=&quot;serif&quot;&gt;toca para ampliar&lt;/span&gt;">Photos <span class="serif">tap to enlarge</span></h2>
+      </div>
+      <p class="sec-note" data-en="Headshots first for casting, then studio sessions for brands, plus on camera frames that show her range." data-es="Primero los headshots para casting, luego las sesiones de estudio para marcas, más fotogramas en cámara que muestran su rango.">Headshots first for casting, then studio sessions for brands, plus on camera frames that show her range.</p>
+    </div>
+    <h3 class="sub-head flush" data-en="Headshots for casting" data-es="Headshots para casting">Headshots for casting</h3>
+    <p class="sub-note" data-en="The first look casting sees: commercial smile, theatrical, green commercial, and three-quarter with tattoos visible." data-es="Lo primero que ve casting: sonrisa comercial, teatral, comercial en verde y tres cuartos con los tatuajes visibles.">The first look casting sees: commercial smile, theatrical, green commercial, and three-quarter with tattoos visible.</p>
+    <div class="gallery">
+      <figure>
+        <button type="button" class="photo-btn" data-photo="assets/a8.jpeg" data-cap-en="Commercial smile, white T-shirt" data-cap-es="Sonrisa comercial, camiseta blanca" data-aria-en="Enlarge photo: Commercial smile, white T-shirt" data-aria-es="Ampliar foto: Sonrisa comercial, camiseta blanca" aria-label="Enlarge photo: Commercial smile, white T-shirt">
+          <img src="assets/a9.jpeg" data-alt-en="Lady Giraldo smiling in a white T-shirt" data-alt-es="Lady Giraldo sonriendo, con camiseta blanca" alt="Lady Giraldo smiling in a white T-shirt" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Commercial smile, white T-shirt" data-es="Sonrisa comercial, camiseta blanca">Commercial smile, white T-shirt</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="photo-btn" data-photo="assets/a10.jpeg" data-cap-en="Theatrical headshot, white T-shirt" data-cap-es="Headshot teatral, camiseta blanca" data-aria-en="Enlarge photo: Theatrical headshot, white T-shirt" data-aria-es="Ampliar foto: Headshot teatral, camiseta blanca" aria-label="Enlarge photo: Theatrical headshot, white T-shirt">
+          <img src="assets/a11.jpeg" data-alt-en="Theatrical headshot of Lady Giraldo in a white T-shirt" data-alt-es="Headshot teatral de Lady Giraldo con camiseta blanca" alt="Theatrical headshot of Lady Giraldo in a white T-shirt" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Theatrical headshot" data-es="Headshot teatral">Theatrical headshot</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="photo-btn" data-photo="assets/a12.jpeg" data-cap-en="Commercial headshot, green shirt" data-cap-es="Headshot comercial, camisa verde" data-aria-en="Enlarge photo: Commercial headshot, green shirt" data-aria-es="Ampliar foto: Headshot comercial, camisa verde" aria-label="Enlarge photo: Commercial headshot, green shirt">
+          <img src="assets/a13.jpeg" data-alt-en="Commercial headshot of Lady Giraldo smiling in a green shirt over a white T-shirt" data-alt-es="Headshot comercial de Lady Giraldo sonriendo, con camisa verde sobre camiseta blanca" alt="Commercial headshot of Lady Giraldo smiling in a green shirt over a white T-shirt" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Commercial headshot, green" data-es="Headshot comercial, verde">Commercial headshot, green</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="photo-btn" data-photo="assets/a14.jpeg" data-cap-en="Three-quarter, tattoos visible" data-cap-es="Tres cuartos, tatuajes visibles" data-aria-en="Enlarge photo: Three-quarter, tattoos visible" data-aria-es="Ampliar foto: Tres cuartos, tatuajes visibles" aria-label="Enlarge photo: Three-quarter, tattoos visible">
+          <img src="assets/a15.jpeg" data-alt-en="Lady Giraldo in a white T-shirt with her arms crossed and her tattooed arm visible" data-alt-es="Lady Giraldo con camiseta blanca, brazos cruzados y el brazo tatuado visible" alt="Lady Giraldo in a white T-shirt with her arms crossed and her tattooed arm visible" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Three-quarter, tattoos visible" data-es="Tres cuartos, tatuajes visibles">Three-quarter, tattoos visible</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="sub-head" data-en="Studio sessions" data-es="Sesiones de estudio">Studio sessions</h3>
+    <p class="sub-note" data-en="Editorial and full body looks for brands and casting. Every photo opens full size." data-es="Looks editoriales y de cuerpo completo para marcas y casting. Cada foto se abre en tamaño completo.">Editorial and full body looks for brands and casting. Every photo opens full size.</p>
+    <div class="sessions">
+      <figure class="s-wide">
+        <button type="button" class="photo-btn" data-photo="assets/a16.jpeg" data-cap-en="Editorial in black and white, black suit" data-cap-es="Editorial en blanco y negro, traje negro" data-aria-en="Enlarge photo: Editorial in black and white, black suit" data-aria-es="Ampliar foto: Editorial en blanco y negro, traje negro" aria-label="Enlarge photo: Editorial in black and white, black suit">
+          <img src="assets/a17.jpeg" data-alt-en="Lady Giraldo reclining in a black suit, black and white editorial photo" data-alt-es="Lady Giraldo recostada con traje negro, foto editorial en blanco y negro" alt="Lady Giraldo reclining in a black suit, black and white editorial photo" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Editorial in black and white" data-es="Editorial en blanco y negro">Editorial in black and white</figcaption>
+      </figure>
+      <figure class="s-back">
+        <button type="button" class="photo-btn" data-photo="assets/a18.jpeg" data-cap-en="Back detail, black look, black and white" data-cap-es="Detalle de espalda, look negro, blanco y negro" data-aria-en="Enlarge photo: Back detail, black look, black and white" data-aria-es="Ampliar foto: Detalle de espalda, look negro, blanco y negro" aria-label="Enlarge photo: Back detail, black look, black and white">
+          <img src="assets/a19.jpeg" data-alt-en="Lady Giraldo in profile wearing an open back black look, black and white photo" data-alt-es="Lady Giraldo de perfil con un look negro de espalda descubierta, foto en blanco y negro" alt="Lady Giraldo in profile wearing an open back black look, black and white photo" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Back detail, black look" data-es="Detalle de espalda, look negro">Back detail, black look</figcaption>
+      </figure>
+      <figure class="s-full">
+        <button type="button" class="photo-btn" data-photo="assets/a20.jpeg" data-cap-en="Full body, black dress · Tz'ikin Productions" data-cap-es="Cuerpo completo, vestido negro · Tz'ikin Productions" data-aria-en="Enlarge photo: Full body, black dress" data-aria-es="Ampliar foto: Cuerpo completo, vestido negro" aria-label="Enlarge photo: Full body, black dress">
+          <img src="assets/a21.jpeg" data-alt-en="Full body studio photo of Lady Giraldo in a black dress and heels" data-alt-es="Foto de estudio de cuerpo completo de Lady Giraldo con vestido negro y tacones" alt="Full body studio photo of Lady Giraldo in a black dress and heels" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Full body, black dress · Tz'ikin Productions" data-es="Cuerpo completo, vestido negro · Tz'ikin Productions">Full body, black dress · Tz'ikin Productions</figcaption>
+      </figure>
+      <figure class="s-full">
+        <button type="button" class="photo-btn" data-photo="assets/a22.jpeg" data-cap-en="Studio pose, black dress · Tz'ikin Productions" data-cap-es="Pose de estudio, vestido negro · Tz'ikin Productions" data-aria-en="Enlarge photo: Studio pose, black dress" data-aria-es="Ampliar foto: Pose de estudio, vestido negro" aria-label="Enlarge photo: Studio pose, black dress">
+          <img src="assets/a23.jpeg" data-alt-en="Lady Giraldo posing on a white studio floor in a black dress" data-alt-es="Lady Giraldo posando sobre el piso blanco del estudio con vestido negro" alt="Lady Giraldo posing on a white studio floor in a black dress" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Studio pose, black dress · Tz'ikin Productions" data-es="Pose de estudio, vestido negro · Tz'ikin Productions">Studio pose, black dress · Tz'ikin Productions</figcaption>
+      </figure>
+      <figure class="s-basics">
+        <button type="button" class="photo-btn" data-photo="assets/a24.jpeg" data-cap-en="Basics and denim editorial, black and white" data-cap-es="Editorial de básicos y denim, blanco y negro" data-aria-en="Enlarge photo: Basics and denim editorial, black and white" data-aria-es="Ampliar foto: Editorial de básicos y denim, blanco y negro" aria-label="Enlarge photo: Basics and denim editorial, black and white">
+          <img src="assets/a25.jpeg" data-alt-en="Black and white editorial photo of Lady Giraldo in basics and open jeans" data-alt-es="Foto editorial en blanco y negro de Lady Giraldo con básicos y jeans abiertos" alt="Black and white editorial photo of Lady Giraldo in basics and open jeans" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Basics and denim, black and white" data-es="Básicos y denim, blanco y negro">Basics and denim, black and white</figcaption>
+      </figure>
+      <figure class="s-basics">
+        <button type="button" class="photo-btn" data-photo="assets/a26.jpeg" data-cap-en="Tattoo detail, basics editorial, black and white" data-cap-es="Detalle de tatuajes, editorial de básicos, blanco y negro" data-aria-en="Enlarge photo: Tattoo detail, basics editorial, black and white" data-aria-es="Ampliar foto: Detalle de tatuajes, editorial de básicos, blanco y negro" aria-label="Enlarge photo: Tattoo detail, basics editorial, black and white">
+          <img src="assets/a27.jpeg" data-alt-en="Black and white editorial photo showing the tattooed arm of Lady Giraldo, in basics and jeans" data-alt-es="Foto editorial en blanco y negro que muestra el brazo tatuado de Lady Giraldo, con básicos y jeans" alt="Black and white editorial photo showing the tattooed arm of Lady Giraldo, in basics and jeans" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Tattoo detail, basics editorial" data-es="Detalle de tatuajes, editorial de básicos">Tattoo detail, basics editorial</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="sub-head" data-en="On camera range" data-es="Rango en cámara">On camera range</h3>
+    <p class="sub-note" data-en="Frames from her acting reel, plus Henry Dances in the park. Vulnerable, listening and intense, and her Park Onlooker on screen." data-es="Fotogramas de su reel de actuación, más Henry Dances en el parque. Vulnerable, en escucha e intensa, y su Park Onlooker en pantalla.">Frames from her acting reel, plus Henry Dances in the park. Vulnerable, listening and intense, and her Park Onlooker on screen.</p>
+    <div class="stills">
+      <figure>
+        <button type="button" class="photo-btn" data-photo="assets/a28.jpeg" data-cap-en="Reel frame, vulnerable" data-cap-es="Fotograma del reel, vulnerable" data-aria-en="Enlarge photo: Reel frame, vulnerable" data-aria-es="Ampliar foto: Fotograma del reel, vulnerable" aria-label="Enlarge photo: Reel frame, vulnerable">
+          <img src="assets/a29.jpeg" data-alt-en="Lady Giraldo in a vulnerable moment from her acting reel" data-alt-es="Lady Giraldo en un momento vulnerable de su reel de actuación" alt="Lady Giraldo in a vulnerable moment from her acting reel" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Vulnerable" data-es="Vulnerable">Vulnerable</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="photo-btn" data-photo="assets/a30.jpeg" data-cap-en="Henry Dances, in the park" data-cap-es="Henry Dances, en el parque" data-aria-en="Enlarge photo: Henry Dances, in the park" data-aria-es="Ampliar foto: Henry Dances, en el parque" aria-label="Enlarge photo: Henry Dances, in the park">
+          <img src="assets/a31.jpeg" data-alt-en="Lady Giraldo as Park Onlooker in Henry Dances, holding her phone in the park" data-alt-es="Lady Giraldo como Park Onlooker en Henry Dances, con su teléfono en el parque" alt="Lady Giraldo as Park Onlooker in Henry Dances, holding her phone in the park" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Henry Dances park" data-es="Henry Dances parque">Henry Dances park</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="photo-btn" data-photo="assets/a32.jpeg" data-cap-en="Reel frame, listening" data-cap-es="Fotograma del reel, en escucha" data-aria-en="Enlarge photo: Reel frame, listening" data-aria-es="Ampliar foto: Fotograma del reel, en escucha" aria-label="Enlarge photo: Reel frame, listening">
+          <img src="assets/a33.jpeg" data-alt-en="Lady Giraldo listening to her scene partner in her acting reel" data-alt-es="Lady Giraldo escuchando a su compañero de escena en su reel de actuación" alt="Lady Giraldo listening to her scene partner in her acting reel" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Listening" data-es="En escucha">Listening</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="photo-btn" data-photo="assets/a34.jpeg" data-cap-en="Reel frame, intense" data-cap-es="Fotograma del reel, intensa" data-aria-en="Enlarge photo: Reel frame, intense" data-aria-es="Ampliar foto: Fotograma del reel, intensa" aria-label="Enlarge photo: Reel frame, intense">
+          <img src="assets/a35.jpeg" data-alt-en="Lady Giraldo in an intense close up from her acting reel" data-alt-es="Lady Giraldo en un primer plano intenso de su reel de actuación" alt="Lady Giraldo in an intense close up from her acting reel" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Intense" data-es="Intensa">Intense</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="sub-head" data-en="Earlier studio session" data-es="Sesión de estudio anterior">Earlier studio session</h3>
+    <p class="sub-note" data-en="Two more professional looks, front and profile." data-es="Dos looks profesionales más, de frente y de perfil.">Two more professional looks, front and profile.</p>
+    <div class="archive">
+      <figure>
+        <button type="button" class="photo-btn" data-photo="assets/a36.jpeg" data-cap-en="Studio look, white top" data-cap-es="Look de estudio, top blanco" data-aria-en="Enlarge photo: Studio look, white top" data-aria-es="Ampliar foto: Look de estudio, top blanco" aria-label="Enlarge photo: Studio look, white top">
+          <img src="assets/a37.jpeg" data-alt-en="Lady Giraldo smiling in a white top and black pants, studio photo" data-alt-es="Lady Giraldo sonriendo con top blanco y pantalón negro, foto de estudio" alt="Lady Giraldo smiling in a white top and black pants, studio photo" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Studio look, white top" data-es="Look de estudio, top blanco">Studio look, white top</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="photo-btn" data-photo="assets/a38.jpeg" data-cap-en="Studio profile, full body" data-cap-es="Perfil de estudio, cuerpo completo" data-aria-en="Enlarge photo: Studio profile, full body" data-aria-es="Ampliar foto: Perfil de estudio, cuerpo completo" aria-label="Enlarge photo: Studio profile, full body">
+          <img src="assets/a39.jpeg" data-alt-en="Full body profile of Lady Giraldo in a white top, black pants and white sneakers, studio photo" data-alt-es="Perfil de cuerpo completo de Lady Giraldo con top blanco, pantalón negro y tenis blancos, foto de estudio" alt="Full body profile of Lady Giraldo in a white top, black pants and white sneakers, studio photo" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Studio profile, full body" data-es="Perfil de estudio, cuerpo completo">Studio profile, full body</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="panel-credits" role="tabpanel" aria-labelledby="tab-credits" tabindex="0" hidden>
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">03</p>
+        <h2 data-en="Credits &lt;span class=&quot;serif&quot;&gt;the work&lt;/span&gt;" data-es="Créditos &lt;span class=&quot;serif&quot;&gt;el trabajo&lt;/span&gt;">Credits <span class="serif">the work</span></h2>
+      </div>
+      <p class="sec-note" data-en="Screen credits, on-camera speaking on national television and music video work, with video and photos inside each project." data-es="Créditos en pantalla, hablando en cámara en televisión nacional y trabajo en video musical, con video y fotos dentro de cada proyecto.">Screen credits, on-camera speaking on national television and music video work, with video and photos inside each project.</p>
+    </div>
+
+    <article class="project">
+      <div class="project-visual dark">
+        <div class="pv-top"><span>2026</span><span data-en="On-camera speaking" data-es="Hablando en cámara">On-camera speaking</span></div>
+        <h3>FOX Sports <span class="serif">FIFA World Cup 2026</span></h3>
+        <p class="pv-role" data-en="Colombia representative" data-es="Representante de Colombia">Colombia representative</p>
+      </div>
+      <div class="project-body">
+        <p class="role-line" data-en="Colombia representative" data-es="Representante de Colombia">Colombia representative</p>
+        <p class="desc" data-en="On-camera speaking on national television, representing Colombia in FOX Sports coverage of the FIFA World Cup 2026, speaking with James Corden on After Hours FOX." data-es="Hablando en cámara en televisión nacional, representando a Colombia en la cobertura de FOX Sports de la Copa Mundial de la FIFA 2026, hablando con James Corden en After Hours FOX.">On-camera speaking on national television, representing Colombia in FOX Sports coverage of the FIFA World Cup 2026, speaking with James Corden on After Hours FOX.</p>
+        <div class="project-meta">
+          <div class="row"><span data-en="On camera" data-es="En cámara">On camera</span><b data-en="Speaking, Colombia representative" data-es="Hablando, representante de Colombia">Speaking, Colombia representative</b></div>
+          <div class="row"><span data-en="Network" data-es="Cadena">Network</span><b>FOX Sports</b></div>
+          <div class="row"><span data-en="Event" data-es="Evento">Event</span><b data-en="FIFA World Cup 2026" data-es="Copa Mundial de la FIFA 2026">FIFA World Cup 2026</b></div>
+          <div class="row"><span data-en="Reel" data-es="Reel">Reel</span><b data-en="93K+ views as of Dec 20, 2026" data-es="93K+ vistas al 20 dic de 2026">93K+ views as of Dec 20, 2026</b></div>
+        </div>
+        <div class="reel-player">
+          <video id="fox-video" controls playsinline preload="metadata" poster="assets/a40.jpeg" data-aria-en="On-camera speaking with James Corden, After Hours FOX" data-aria-es="Hablando en cámara con James Corden, After Hours FOX" aria-label="On-camera speaking with James Corden, After Hours FOX">
+            <source src="assets/a41.octet-stream" type="video/mp4">
+            <span data-en="Your browser cannot play this video. Email me at ladygiraldo.actress@gmail.com and I will send it to you." data-es="Tu navegador no puede reproducir este video. Escríbeme a ladygiraldo.actress@gmail.com y te lo envío.">Your browser cannot play this video. Email me at ladygiraldo.actress@gmail.com and I will send it to you.</span>
+          </video>
+        </div>
+        <p class="reel-cap" style="margin-bottom:28px"><b data-en="On-camera speaking with James Corden" data-es="Hablando en cámara con James Corden">On-camera speaking with James Corden</b><span data-en="After Hours FOX · 36 seconds" data-es="After Hours FOX · 36 segundos">After Hours FOX · 36 seconds</span></p>
+        <div class="project-photos">
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a42.jpeg" data-cap-en="FOX Sports studio, representing Colombia" data-cap-es="Estudio de FOX Sports, representando a Colombia" data-aria-en="Enlarge photo: FOX Sports studio, representing Colombia" data-aria-es="Ampliar foto: Estudio de FOX Sports, representando a Colombia" aria-label="Enlarge photo: FOX Sports studio, representing Colombia">
+              <img src="assets/a43.jpeg" data-alt-en="Lady Giraldo in a Colombia colors top in the FOX Sports studio during FIFA World Cup 2026 coverage" data-alt-es="Lady Giraldo con los colores de Colombia en el estudio de FOX Sports durante la cobertura de la Copa Mundial de la FIFA 2026" alt="Lady Giraldo in a Colombia colors top in the FOX Sports studio during FIFA World Cup 2026 coverage" loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="In the FOX Sports studio" data-es="En el estudio de FOX Sports">In the FOX Sports studio</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a44.jpeg" data-cap-en="Colombia jersey and sombrero vueltiao, FOX Sports" data-cap-es="Camiseta de Colombia y sombrero vueltiao, FOX Sports" data-aria-en="Enlarge photo: Colombia jersey and sombrero vueltiao, FOX Sports" data-aria-es="Ampliar foto: Camiseta de Colombia y sombrero vueltiao, FOX Sports" aria-label="Enlarge photo: Colombia jersey and sombrero vueltiao, FOX Sports">
+              <img src="assets/a45.jpeg" data-alt-en="Lady Giraldo wearing a Colombia jersey and a sombrero vueltiao on the FOX Sports set" data-alt-es="Lady Giraldo con camiseta de Colombia y sombrero vueltiao en el set de FOX Sports" alt="Lady Giraldo wearing a Colombia jersey and a sombrero vueltiao on the FOX Sports set" loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="Colombia jersey and sombrero vueltiao" data-es="Camiseta de Colombia y sombrero vueltiao">Colombia jersey and sombrero vueltiao</figcaption>
+          </figure>
+        </div>
+        <div class="project-actions">
+          <a class="btn btn-solid" href="https://www.instagram.com/reel/DhESK81If5I/" target="_blank" rel="noopener noreferrer"><span data-en="Watch the reel" data-es="Ver el reel">Watch the reel</span> <span aria-hidden="true">▶</span></a>
+          <span class="hint" data-en="93K+ views as of Dec 20, 2026" data-es="93K+ vistas al 20 dic de 2026">93K+ views as of Dec 20, 2026</span>
+        </div>
+      </div>
+    </article>
+    <article class="project">
+      <div class="project-visual green">
+        <div class="pv-top"><span>2026</span><span data-en="Screen credit" data-es="Crédito en pantalla">Screen credit</span></div>
+        <h3>Henry Dances <span class="serif" data-en="as Park Onlooker" data-es="como Park Onlooker">as Park Onlooker</span></h3>
+        <p class="pv-role" data-en="Directed by Mike Voutsinos" data-es="Dirigido por Mike Voutsinos">Directed by Mike Voutsinos</p>
+      </div>
+      <div class="project-body">
+        <p class="role-line">Park Onlooker</p>
+        <p class="desc" data-en="Her most recent screen credit, in the role of Park Onlooker." data-es="Su crédito en pantalla más reciente, en el papel de Park Onlooker.">Her most recent screen credit, in the role of Park Onlooker.</p>
+        <div class="project-meta">
+          <div class="row"><span data-en="Role" data-es="Personaje">Role</span><b>Park Onlooker</b></div>
+          <div class="row"><span data-en="Director" data-es="Director">Director</span><b>Mike Voutsinos</b></div>
+          <div class="row"><span data-en="Year" data-es="Año">Year</span><b>2026</b></div>
+        </div>
+        <div class="project-photos single">
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a46.jpeg" data-cap-en="Lady Giraldo with the Henry Dances poster, her name in the poster credits" data-cap-es="Lady Giraldo con el cartel de Henry Dances, su nombre en los créditos del cartel" data-aria-en="Enlarge photo: Lady Giraldo with the Henry Dances poster" data-aria-es="Ampliar foto: Lady Giraldo con el cartel de Henry Dances" aria-label="Enlarge photo: Lady Giraldo with the Henry Dances poster">
+              <img src="assets/a47.jpeg" data-alt-en="Lady Giraldo smiling next to the Henry Dances poster, with her name visible in the poster credits" data-alt-es="Lady Giraldo sonriendo junto al cartel de Henry Dances, con su nombre visible en los créditos del cartel" alt="Lady Giraldo smiling next to the Henry Dances poster, with her name visible in the poster credits" loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="Lady Giraldo with the Henry Dances poster" data-es="Lady Giraldo con el cartel de Henry Dances">Lady Giraldo with the Henry Dances poster</figcaption>
+          </figure>
+        </div>
+        <div class="project-actions">
+          <a class="btn btn-solid" href="https://youtu.be/EY1abtEAnjY?is=BtM2bn-bebm8pMlK" target="_blank" rel="noopener noreferrer"><span data-en="Watch on YouTube" data-es="Ver en YouTube">Watch on YouTube</span> <span aria-hidden="true">▶</span></a>
+          <span class="hint" data-en="Her name in the poster credits" data-es="Su nombre en los créditos del cartel">Her name in the poster credits</span>
+        </div>
+      </div>
+    </article>
+    <article class="project">
+      <div class="project-visual dark">
+        <div class="pv-top"><span>2025</span><span data-en="Short film" data-es="Cortometraje">Short film</span></div>
+        <h3>Hermano <span class="serif" data-en="as Fernanda" data-es="como Fernanda">as Fernanda</span></h3>
+        <p class="pv-role" data-en="Directed by Jeremy Castillo" data-es="Dirigido por Jeremy Castillo">Directed by Jeremy Castillo</p>
+      </div>
+      <div class="project-body">
+        <p class="role-line">Fernanda</p>
+        <p class="desc" data-en="A named role, Fernanda, in a short film from February 2025." data-es="Personaje con nombre, Fernanda, en un cortometraje de febrero de 2025.">A named role, Fernanda, in a short film from February 2025.</p>
+        <div class="project-meta">
+          <div class="row"><span data-en="Role" data-es="Personaje">Role</span><b>Fernanda</b></div>
+          <div class="row"><span data-en="Director" data-es="Director">Director</span><b>Jeremy Castillo</b></div>
+          <div class="row"><span data-en="Format" data-es="Formato">Format</span><b data-en="Short film, February 2025" data-es="Cortometraje, febrero de 2025">Short film, February 2025</b></div>
+        </div>
+        <div class="project-photos">
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a48.jpeg" data-cap-en="Hermano set" data-cap-es="Set de Hermano" data-aria-en="Enlarge photo: Hermano set" data-aria-es="Ampliar foto: Set de Hermano" aria-label="Enlarge photo: Hermano set">
+              <img src="assets/a49.jpeg" data-alt-en="The Hermano film set, a living room set with a sofa, monitor and lighting equipment" data-alt-es="El set de Hermano, una sala construida para filmar con sofá, monitor y equipo de iluminación" alt="The Hermano film set, a living room set with a sofa, monitor and lighting equipment" loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="Hermano set" data-es="Set de Hermano">Hermano set</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a50.jpeg" data-cap-en="On set, Hermano" data-cap-es="En set, Hermano" data-aria-en="Enlarge photo: On set, Hermano" data-aria-es="Ampliar foto: En set, Hermano" aria-label="Enlarge photo: On set, Hermano">
+              <img src="assets/a51.jpeg" data-alt-en="Lady Giraldo on the Hermano set, taking a mirror photo in a pink sweater, black leggings and black boots" data-alt-es="Lady Giraldo en el set de Hermano, tomándose una foto en el espejo con suéter rosado, leggings negros y botas negras" alt="Lady Giraldo on the Hermano set, taking a mirror photo in a pink sweater, black leggings and black boots" loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="On set, Hermano" data-es="En set, Hermano">On set, Hermano</figcaption>
+          </figure>
+        </div>
+        <div class="project-actions">
+          <a class="btn btn-solid" href="https://youtu.be/Ir6oWmUwFkY?is=KQPqh4aopClM53oR" target="_blank" rel="noopener noreferrer"><span data-en="Watch on YouTube" data-es="Ver en YouTube">Watch on YouTube</span> <span aria-hidden="true">▶</span></a>
+          <span class="hint" data-en="Tap any photo to see it full size" data-es="Toca cualquier foto para verla en tamaño completo">Tap any photo to see it full size</span>
+        </div>
+      </div>
+    </article>
+    <article class="project">
+      <div class="project-visual green">
+        <div class="pv-top"><span>2024</span><span data-en="Screen credit" data-es="Crédito en pantalla">Screen credit</span></div>
+        <h3>Kiiek <span class="serif" data-en="as Tikan Villager" data-es="como Tikan Villager">as Tikan Villager</span></h3>
+        <p class="pv-role" data-en="Industry Spotlight 2024, Warner Bros." data-es="Industry Spotlight 2024, Warner Bros.">Industry Spotlight 2024, Warner Bros.</p>
+      </div>
+      <div class="project-body">
+        <p class="role-line">Tikan Villager</p>
+        <p class="desc" data-en="Credited on screen as a Tikan Villager. Screened at the Azusa Pacific University Industry Spotlight 2024 at Warner Bros., with red carpet and behind the scenes photos from set." data-es="Acreditada en pantalla como Tikan Villager. Proyectado en el Industry Spotlight 2024 de Azusa Pacific University en Warner Bros., con fotos de alfombra roja y del detrás de cámaras en el set.">Credited on screen as a Tikan Villager. Screened at the Azusa Pacific University Industry Spotlight 2024 at Warner Bros., with red carpet and behind the scenes photos from set.</p>
+        <div class="project-meta">
+          <div class="row"><span data-en="Role" data-es="Personaje">Role</span><b>Tikan Villager</b></div>
+          <div class="row"><span data-en="Screening" data-es="Proyección">Screening</span><b data-en="Industry Spotlight 2024, Azusa Pacific University, Warner Bros." data-es="Industry Spotlight 2024, Azusa Pacific University, Warner Bros.">Industry Spotlight 2024, Azusa Pacific University, Warner Bros.</b></div>
+          <div class="row"><span data-en="Year" data-es="Año">Year</span><b>2024</b></div>
+        </div>
+        <div class="project-photos">
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a52.jpeg" data-cap-en="Kiiek red carpet, Azusa Pacific University Industry Spotlight 2024, Warner Bros." data-cap-es="Alfombra roja de Kiiek, Industry Spotlight 2024 de Azusa Pacific University, Warner Bros." data-aria-en="Enlarge photo: Kiiek red carpet, Azusa Pacific University Industry Spotlight 2024, Warner Bros." data-aria-es="Ampliar foto: Alfombra roja de Kiiek, Industry Spotlight 2024 de Azusa Pacific University, Warner Bros." aria-label="Enlarge photo: Kiiek red carpet, Azusa Pacific University Industry Spotlight 2024, Warner Bros.">
+              <img src="assets/a53.jpeg" data-alt-en="Lady Giraldo in a black gown on the red carpet in front of the Azusa Pacific University Industry Spotlight 2024 marquee at Warner Bros." data-alt-es="Lady Giraldo con vestido negro en la alfombra roja frente a la marquesina del Industry Spotlight 2024 de Azusa Pacific University en Warner Bros." alt="Lady Giraldo in a black gown on the red carpet in front of the Azusa Pacific University Industry Spotlight 2024 marquee at Warner Bros." loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="Kiiek red carpet, Azusa Pacific University Industry Spotlight 2024, Warner Bros." data-es="Alfombra roja de Kiiek, Industry Spotlight 2024 de Azusa Pacific University, Warner Bros.">Kiiek red carpet, Azusa Pacific University Industry Spotlight 2024, Warner Bros.</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a54.jpeg" data-cap-en="Warner Bros. lot, Industry Spotlight night" data-cap-es="Estudios Warner Bros., noche del Industry Spotlight" data-aria-en="Enlarge photo: Warner Bros. lot, Industry Spotlight night" data-aria-es="Ampliar foto: Estudios Warner Bros., noche del Industry Spotlight" aria-label="Enlarge photo: Warner Bros. lot, Industry Spotlight night">
+              <img src="assets/a55.jpeg" data-alt-en="Lady Giraldo in a black gown at night on the Warner Bros. lot, with the red Warner Bros. water tower behind her" data-alt-es="Lady Giraldo con vestido negro de noche en los estudios Warner Bros., con la torre de agua roja de Warner Bros. detrás" alt="Lady Giraldo in a black gown at night on the Warner Bros. lot, with the red Warner Bros. water tower behind her" loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="Warner Bros. lot, Industry Spotlight night" data-es="Estudios Warner Bros., noche del Industry Spotlight">Warner Bros. lot, Industry Spotlight night</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a56.jpeg" data-cap-en="Kiiek, behind the scenes on set" data-cap-es="Kiiek, detrás de cámaras en el set" data-aria-en="Enlarge photo: Kiiek, behind the scenes on set" data-aria-es="Ampliar foto: Kiiek, detrás de cámaras en el set" aria-label="Enlarge photo: Kiiek, behind the scenes on set">
+              <img src="assets/a57.jpeg" data-alt-en="Lady Giraldo in costume smiling on the outdoor Kiiek set, with cast and camera crew behind her" data-alt-es="Lady Giraldo en vestuario sonriendo en el set en exteriores de Kiiek, con el elenco y el equipo de cámara detrás" alt="Lady Giraldo in costume smiling on the outdoor Kiiek set, with cast and camera crew behind her" loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="Kiiek, on set" data-es="Kiiek, en el set">Kiiek, on set</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a58.jpeg" data-cap-en="Kiiek screening credits: Tikan Villagers, Lady Giraldo" data-cap-es="Créditos de Kiiek en la proyección: Tikan Villagers, Lady Giraldo" data-aria-en="Enlarge photo: Kiiek screening credits: Tikan Villagers, Lady Giraldo" data-aria-es="Ampliar foto: Créditos de Kiiek en la proyección: Tikan Villagers, Lady Giraldo" aria-label="Enlarge photo: Kiiek screening credits: Tikan Villagers, Lady Giraldo">
+              <img src="assets/a59.jpeg" data-alt-en="Kiiek screening credits on screen, listing Lady Giraldo under Tikan Villagers" data-alt-es="Créditos de Kiiek en pantalla, con Lady Giraldo bajo Tikan Villagers" alt="Kiiek screening credits on screen, listing Lady Giraldo under Tikan Villagers" loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="Screen credit: Tikan Villagers, Lady Giraldo" data-es="Crédito en pantalla: Tikan Villagers, Lady Giraldo">Screen credit: Tikan Villagers, Lady Giraldo</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a60.jpeg" data-cap-en="Kiiek, behind the scenes" data-cap-es="Kiiek, detrás de cámaras" data-aria-en="Enlarge photo: Kiiek, behind the scenes" data-aria-es="Ampliar foto: Kiiek, detrás de cámaras" aria-label="Enlarge photo: Kiiek, behind the scenes">
+              <img src="assets/a61.jpeg" data-alt-en="Lady Giraldo in costume with stage blood on set for Kiiek" data-alt-es="Lady Giraldo en vestuario, con sangre de utilería, en el set de Kiiek" alt="Lady Giraldo in costume with stage blood on set for Kiiek" loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="Kiiek, behind the scenes" data-es="Kiiek, detrás de cámaras">Kiiek, behind the scenes</figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a62.jpeg" data-cap-en="Kiiek, on set" data-cap-es="Kiiek, en el set" data-aria-en="Enlarge photo: Kiiek, on set" data-aria-es="Ampliar foto: Kiiek, en el set" aria-label="Enlarge photo: Kiiek, on set">
+              <img src="assets/a63.jpeg" data-alt-en="Film set outdoors for Kiiek, with Lady Giraldo in costume on the ground and the camera crew at work" data-alt-es="Set de filmación en exteriores de Kiiek, con Lady Giraldo en vestuario en el suelo y el equipo de cámara trabajando" alt="Film set outdoors for Kiiek, with Lady Giraldo in costume on the ground and the camera crew at work" loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="Kiiek, on set" data-es="Kiiek, en el set">Kiiek, on set</figcaption>
+          </figure>
+        </div>
+        <div class="project-actions">
+          <span class="hint" data-en="Tap any photo to see it full size" data-es="Toca cualquier foto para verla en tamaño completo">Tap any photo to see it full size</span>
+        </div>
+      </div>
+    </article>
+    <article class="project">
+      <div class="project-visual dark">
+        <div class="pv-top"><span data-en="English scene" data-es="Escena en inglés">English scene</span><span data-en="Short" data-es="Cortometraje">Short</span></div>
+        <h3 data-en="Domestic violence &lt;span class=&quot;serif&quot;&gt;as Ariana&lt;/span&gt;" data-es="Violencia doméstica &lt;span class=&quot;serif&quot;&gt;como Ariana&lt;/span&gt;">Domestic violence <span class="serif">as Ariana</span></h3>
+        <p class="pv-role" data-en="English dramatic scene" data-es="Escena dramática en inglés">English dramatic scene</p>
+      </div>
+      <div class="project-body">
+        <p class="role-line">Ariana</p>
+        <p class="desc" data-en="A domestic violence short, with Lady as Ariana in an English dramatic scene. Watch the scene here, with a behind the scenes photo from set." data-es="Un cortometraje de violencia doméstica, con Lady como Ariana en una escena dramática en inglés. Mira la escena aquí, con una foto del detrás de cámaras en el set.">A domestic violence short, with Lady as Ariana in an English dramatic scene. Watch the scene here, with a behind the scenes photo from set.</p>
+        <div class="project-meta">
+          <div class="row"><span data-en="Role" data-es="Personaje">Role</span><b>Ariana</b></div>
+          <div class="row"><span data-en="Language" data-es="Idioma">Language</span><b data-en="English" data-es="Inglés">English</b></div>
+          <div class="row"><span data-en="Format" data-es="Formato">Format</span><b data-en="Short, dramatic scene" data-es="Cortometraje, escena dramática">Short, dramatic scene</b></div>
+        </div>
+        <div class="reel-player">
+          <video id="domestic-video" controls playsinline preload="metadata" poster="assets/a64.jpeg" data-aria-en="English scene: Ariana, Lady Giraldo" data-aria-es="Escena en inglés: Ariana, Lady Giraldo" aria-label="English scene: Ariana, Lady Giraldo">
+            <source src="assets/a65.octet-stream" type="video/mp4">
+            <span data-en="Your browser cannot play this video. Email me at ladygiraldo.actress@gmail.com and I will send it to you." data-es="Tu navegador no puede reproducir este video. Escríbeme a ladygiraldo.actress@gmail.com y te lo envío.">Your browser cannot play this video. Email me at ladygiraldo.actress@gmail.com and I will send it to you.</span>
+          </video>
+        </div>
+        <p class="reel-cap" style="margin-bottom:28px"><b data-en="English scene: Ariana" data-es="Escena en inglés: Ariana">English scene: Ariana</b><span data-en="74 seconds · plays here" data-es="74 segundos · se ve aquí mismo">74 seconds · plays here</span></p>
+        <div class="project-photos single">
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a66.jpeg" data-cap-en="Domestic violence short, behind the scenes" data-cap-es="Cortometraje de violencia doméstica, detrás de cámaras" data-aria-en="Enlarge photo: Domestic violence short, behind the scenes" data-aria-es="Ampliar foto: Cortometraje de violencia doméstica, detrás de cámaras" aria-label="Enlarge photo: Domestic violence short, behind the scenes">
+              <img src="assets/a67.jpeg" data-alt-en="Camera monitor showing Lady Giraldo in character on set for the domestic violence short" data-alt-es="Monitor de cámara que muestra a Lady Giraldo en personaje en el set del cortometraje de violencia doméstica" alt="Camera monitor showing Lady Giraldo in character on set for the domestic violence short" loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="On set, camera monitor" data-es="En el set, monitor de cámara">On set, camera monitor</figcaption>
+          </figure>
+        </div>
+        <div class="project-actions">
+          <span class="hint" data-en="Tap the photo to see it full size" data-es="Toca la foto para verla en tamaño completo">Tap the photo to see it full size</span>
+        </div>
+      </div>
+    </article>
+    <article class="project">
+      <div class="project-visual green">
+        <div class="pv-top"><span data-en="On set" data-es="En el set">On set</span><span data-en="Music video" data-es="Video musical">Music video</span></div>
+        <h3>Messy <span class="serif" data-en="music video" data-es="video musical">music video</span></h3>
+        <p class="pv-role" data-en="Behind the scenes" data-es="Detrás de cámaras">Behind the scenes</p>
+      </div>
+      <div class="project-body">
+        <p class="role-line" data-en="Music video" data-es="Video musical">Music video</p>
+        <p class="desc" data-en="On set for the Messy music video, during a night shoot. Behind the scenes from the production." data-es="En el set del video musical Messy, durante una grabación nocturna. Detrás de cámaras de la producción.">On set for the Messy music video, during a night shoot. Behind the scenes from the production.</p>
+        <div class="project-meta">
+          <div class="row"><span data-en="Format" data-es="Formato">Format</span><b data-en="Music video" data-es="Video musical">Music video</b></div>
+          <div class="row"><span data-en="On set" data-es="En el set">On set</span><b data-en="Night shoot, behind the scenes" data-es="Grabación nocturna, detrás de cámaras">Night shoot, behind the scenes</b></div>
+        </div>
+        <div class="project-photos single">
+          <figure>
+            <button type="button" class="photo-btn" data-photo="assets/a68.jpeg" data-cap-en="Messy, music video, behind the scenes" data-cap-es="Messy, video musical, detrás de cámaras" data-aria-en="Enlarge photo: Messy, music video, behind the scenes" data-aria-es="Ampliar foto: Messy, video musical, detrás de cámaras" aria-label="Enlarge photo: Messy, music video, behind the scenes">
+              <img src="assets/a69.jpeg" data-alt-en="Night shoot monitor and camera on set for the Messy music video" data-alt-es="Monitor y cámara en una grabación nocturna del video musical Messy" alt="Night shoot monitor and camera on set for the Messy music video" loading="lazy">
+              <span class="view" data-en="View" data-es="Ver">View</span>
+            </button>
+            <figcaption data-en="Messy, behind the scenes" data-es="Messy, detrás de cámaras">Messy, behind the scenes</figcaption>
+          </figure>
+        </div>
+        <div class="project-actions">
+          <span class="hint" data-en="Tap the photo to see it full size" data-es="Toca la foto para verla en tamaño completo">Tap the photo to see it full size</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+<section class="panel" id="panel-training" role="tabpanel" aria-labelledby="tab-training" tabindex="0" hidden>
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">04</p>
+        <h2 data-en="Training and credentials" data-es="Formación y credenciales">Training and credentials</h2>
+      </div>
+      <p class="sec-note" data-en="Acting since childhood, trained in Bogotá and Los Angeles, with on-set background experience, a beauty background and dance." data-es="Actuando desde niña, con formación en Bogotá y Los Ángeles, experiencia de background en set, base en belleza y baile.">Acting since childhood, trained in Bogotá and Los Angeles, with on-set background experience, a beauty background and dance.</p>
+    </div>
+    <div class="training-grid">
+    <div class="creds">
+      <div class="cred"><b>Academia Charlot, Bogotá</b><span data-en="Acting training, 2009 to 2010" data-es="Formación actoral, 2009 a 2010">Acting training, 2009 to 2010</span></div>
+      <div class="cred"><b>LA Acting Studios</b><span data-en="Acting training, 2025" data-es="Formación actoral, 2025">Acting training, 2025</span></div>
+      <div class="cred"><b>Central Casting</b><span data-en="On-set background experience" data-es="Experiencia de background en set">On-set background experience</span></div>
+      <div class="cred"><b data-en="Beauty background" data-es="Formación en belleza">Beauty background</b><span data-en="Maybelline Colombia 2019 · PROSALON commercial makeup diploma, 18 hours, Bogotá 2019" data-es="Maybelline Colombia 2019 · Diploma PROSALON en maquillaje comercial, 18 horas, Bogotá 2019">Maybelline Colombia 2019 · PROSALON commercial makeup diploma, 18 hours, Bogotá 2019</span></div>
+      <div class="cred"><b data-en="Dance, intermediate (heels)" data-es="Baile, intermedio (heels)">Dance, intermediate (heels)</b><span><span data-en="Heels class, Playground LA" data-es="Clase de heels, Playground LA">Heels class, Playground LA</span> · <a href="https://www.instagram.com/reel/C2_OV8ULAHl/" target="_blank" rel="noopener noreferrer"><span data-en="Watch dance clip" data-es="Ver clip de baile">Watch dance clip</span> ↗</a></span></div>
+    </div>
+      <figure class="training-photo">
+        <button type="button" class="photo-btn" data-photo="assets/a70.jpeg" data-cap-en="Peter Pan, Academia Charlot, acting since childhood" data-cap-es="Peter Pan, Academia Charlot, actuando desde niña" data-aria-en="Enlarge photo: Peter Pan, Academia Charlot, acting since childhood" data-aria-es="Ampliar foto: Peter Pan, Academia Charlot, actuando desde niña" aria-label="Enlarge photo: Peter Pan, Academia Charlot, acting since childhood">
+          <img src="assets/a71.jpeg" data-alt-en="Young Lady Giraldo backstage with castmates during Peter Pan at Academia Charlot" data-alt-es="Lady Giraldo joven tras bambalinas con compañeros de elenco durante Peter Pan en Academia Charlot" alt="Young Lady Giraldo backstage with castmates during Peter Pan at Academia Charlot" loading="lazy">
+          <span class="view" data-en="View" data-es="Ver">View</span>
+        </button>
+        <figcaption data-en="Peter Pan, Academia Charlot, acting since childhood" data-es="Peter Pan, Academia Charlot, actuando desde niña">Peter Pan, Academia Charlot, acting since childhood</figcaption>
+      </figure>
+    </div>
+    <h3 class="sub-head" data-en="On set · LA Acting Studios reel" data-es="En el set · Reel con LA Acting Studios">On set · LA Acting Studios reel</h3>
+    <p class="sub-note" data-en="Behind the scenes filming her acting reel. Tap any photo to see it full size." data-es="Detrás de cámaras grabando su reel de actuación. Toca cualquier foto para verla en tamaño completo.">Behind the scenes filming her acting reel. Tap any photo to see it full size.</p>
+    <div class="training-bts">
+      <figure class="bts-la-acting">
+              <button type="button" class="photo-btn" data-photo="assets/a72.jpeg" data-cap-en="LA Acting Studios reel, behind the scenes" data-cap-es="Reel con LA Acting Studios, detrás de cámaras" data-aria-en="Enlarge photo: LA Acting Studios reel, behind the scenes" data-aria-es="Ampliar foto: Reel con LA Acting Studios, detrás de cámaras" aria-label="Enlarge photo: LA Acting Studios reel, behind the scenes">
+                <img src="assets/a73.jpeg" data-alt-en="Lady Giraldo in character at a desk, filming her acting reel with LA Acting Studios" data-alt-es="Lady Giraldo en personaje en un escritorio, grabando su reel de actuación con LA Acting Studios" alt="Lady Giraldo in character at a desk, filming her acting reel with LA Acting Studios" loading="lazy">
+                <span class="view" data-en="View" data-es="Ver">View</span>
+              </button>
+              <figcaption data-en="LA Acting Studios reel" data-es="Reel con LA Acting Studios">LA Acting Studios reel</figcaption>
+            </figure>
+      <figure class="bts-la-acting-camera">
+              <button type="button" class="photo-btn" data-photo="assets/a74.jpeg" data-cap-en="LA Acting Studios reel, behind the camera" data-cap-es="Reel con LA Acting Studios, detrás de la cámara" data-aria-en="Enlarge photo: LA Acting Studios reel, behind the camera" data-aria-es="Ampliar foto: Reel con LA Acting Studios, detrás de la cámara" aria-label="Enlarge photo: LA Acting Studios reel, behind the camera">
+                <img src="assets/a75.jpeg" data-alt-en="Camera and monitor filming Lady Giraldo in her acting reel scene with LA Acting Studios" data-alt-es="Cámara y monitor grabando a Lady Giraldo en la escena de su reel con LA Acting Studios" alt="Camera and monitor filming Lady Giraldo in her acting reel scene with LA Acting Studios" loading="lazy">
+                <span class="view" data-en="View" data-es="Ver">View</span>
+              </button>
+              <figcaption data-en="LA Acting Studios, behind the camera" data-es="LA Acting Studios, detrás de la cámara">LA Acting Studios, behind the camera</figcaption>
+            </figure>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="panel-creator" role="tabpanel" aria-labelledby="tab-creator" tabindex="0" hidden>
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">05</p>
+        <h2 data-en="Creator &lt;span class=&quot;serif&quot;&gt;organic, from zero&lt;/span&gt;" data-es="Creadora &lt;span class=&quot;serif&quot;&gt;orgánica, desde cero&lt;/span&gt;">Creator <span class="serif">organic, from zero</span></h2>
+      </div>
+      <p class="sec-note" data-en="For brands: an actress who also creates, with an audience that already trusts her face." data-es="Para marcas: una actriz que también crea, con una audiencia que ya confía en su cara.">For brands: an actress who also creates, with an audience that already trusts her face.</p>
+    </div>
+    <div class="creator-panel">
+      <div class="creator-top">
+        <h3 data-en="Organic content creator. &lt;span class=&quot;serif&quot;&gt;A real community, built from zero.&lt;/span&gt;" data-es="Creadora de contenido orgánico. &lt;span class=&quot;serif&quot;&gt;Una comunidad real, creada desde cero.&lt;/span&gt;">Organic content creator. <span class="serif">A real community, built from zero.</span></h3>
+        <p data-en="Short form storytelling in English and Spanish, made by an actress: scripted, performed and edited with intention, never random." data-es="Historias en formato corto en inglés y español, hechas por una actriz: escritas, actuadas y editadas con intención, nunca al azar.">Short form storytelling in English and Spanish, made by an actress: scripted, performed and edited with intention, never random.</p>
+      </div>
+      <ul class="creator-fit">
+        <li data-en="Beauty and makeup" data-es="Belleza y maquillaje">Beauty and makeup</li>
+        <li data-en="Film and entertainment" data-es="Cine y entretenimiento">Film and entertainment</li>
+        <li data-en="Lifestyle and story" data-es="Lifestyle e historia">Lifestyle and story</li>
+        <li data-en="English and Spanish versions" data-es="Versiones en inglés y español">English and Spanish versions</li>
+      </ul>
+      <div class="metrics">
+        <div class="metric"><b>99,582</b><span data-en="views, Nov 18 to Dec 17, 2026" data-es="vistas, 18 nov a 17 dic de 2026">views, Nov 18 to Dec 17, 2026</span></div>
+        <div class="metric"><b>30,413</b><span data-en="viewers reached in the period" data-es="espectadores alcanzados en el periodo">viewers reached in the period</span></div>
+        <div class="metric"><b>3,618</b><span data-en="profile visits in the period" data-es="visitas al perfil en el periodo">profile visits in the period</span></div>
+        <div class="metric"><b data-en="25 to 44" data-es="25 a 44">25 to 44</b><span data-en="core audience age" data-es="edad principal de la audiencia">core audience age</span></div>
+      </div>
+      <p class="audience-source" data-en="Source: internal account insights for Nov 18 to Dec 17, 2026. These figures describe that period only. They are account history, not a forecast for any single post or campaign." data-es="Fuente: estadísticas internas de la cuenta, del 18 de noviembre al 17 de diciembre de 2026. Estas cifras describen solo ese periodo. Son historial de la cuenta, no un pronóstico para una publicación o campaña en particular.">Source: internal account insights for Nov 18 to Dec 17, 2026. These figures describe that period only. They are account history, not a forecast for any single post or campaign.</p>
+    </div>
+
+    <div class="ugc-grid">
+      <div class="ugc-copy">
+        <h3 class="sub-head" data-en="Selected UGC creator for drmtlgy" data-es="Creadora UGC seleccionada para drmtlgy">Selected UGC creator for drmtlgy</h3>
+        <p data-en="A real example of her brand work: a vertical beauty ad made for social media, performed and presented by her." data-es="Un ejemplo real de su trabajo para marcas: un anuncio vertical de belleza para redes sociales, actuado y presentado por ella.">A real example of her brand work: a vertical beauty ad made for social media, performed and presented by her.</p>
+        <div class="snapshot">
+          <div class="row"><span data-en="Brand" data-es="Marca">Brand</span><b>drmtlgy</b></div>
+          <div class="row"><span data-en="Format" data-es="Formato">Format</span><b data-en="Vertical UGC, beauty" data-es="UGC vertical, belleza">Vertical UGC, beauty</b></div>
+        </div>
+      </div>
+      <div class="ugc-player">
+        <video id="ugc-video" controls playsinline preload="metadata" poster="assets/a76.jpeg" data-aria-en="UGC example for drmtlgy, Lady Giraldo" data-aria-es="Ejemplo UGC para drmtlgy, Lady Giraldo" aria-label="UGC example for drmtlgy, Lady Giraldo">
+          <source src="assets/a77.octet-stream" type="video/mp4">
+          <span data-en="Your browser cannot play this video. Email me at ladygiraldo.actress@gmail.com and I will send it to you." data-es="Tu navegador no puede reproducir este video. Escríbeme a ladygiraldo.actress@gmail.com y te lo envío.">Your browser cannot play this video. Email me at ladygiraldo.actress@gmail.com and I will send it to you.</span>
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="panel-services" role="tabpanel" aria-labelledby="tab-services" tabindex="0" hidden>
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-kicker">06</p>
+        <h2 data-en="Services" data-es="Servicios">Services</h2>
+      </div>
+      <p class="sec-note" data-en="Film, television, commercials and brand content, each with the same care and the same respect." data-es="Cine, televisión, comerciales y contenido para marcas, cada uno con la misma entrega y el mismo respeto.">Film, television, commercials and brand content, each with the same care and the same respect.</p>
+    </div>
+    <div class="service-list">
+      <article class="service">
+        <h3 data-en="Film and television" data-es="Cine y televisión">Film and television</h3>
+        <p data-en="Characters in English and Spanish. Based in Los Angeles and available as a local hire." data-es="Personajes en inglés y español. Base en Los Ángeles y disponible como local hire.">Characters in English and Spanish. Based in Los Angeles and available as a local hire.</p>
+        <a href="mailto:ladygiraldo.actress@gmail.com?subject=Casting%20enquiry%3A%20Lady%20Giraldo" data-en="Email for casting" data-es="Escríbeme para casting">Email for casting</a>
+      </article>
+      <article class="service">
+        <h3 data-en="Commercials" data-es="Comerciales">Commercials</h3>
+        <p data-en="Advertising in English and Spanish, with an eye for beauty and commercial makeup." data-es="Publicidad en inglés y español, con ojo para la belleza y el maquillaje comercial.">Advertising in English and Spanish, with an eye for beauty and commercial makeup.</p>
+        <a href="mailto:ladygiraldo.actress@gmail.com?subject=Commercial%20casting%3A%20Lady%20Giraldo" data-en="Email for casting" data-es="Escríbeme para casting">Email for casting</a>
+      </article>
+      <article class="service">
+        <h3 data-en="Brand content and UGC" data-es="Contenido para marcas y UGC">Brand content and UGC</h3>
+        <p><span data-en="Organic video created for your brand, ready for your channels, in English or Spanish." data-es="Video orgánico creado para tu marca, listo para tus canales, en inglés o en español.">Organic video created for your brand, ready for your channels, in English or Spanish.</span></p>
+        <a href="https://collabstr.com/dylagiraldo" target="_blank" rel="noopener" data-en="Book on Collabstr" data-es="Pedir en Collabstr">Book on Collabstr</a>
+      </article>
+    </div>
+    <p class="services-note"><span data-en="Rates and packages are on" data-es="Las tarifas y los paquetes están en">Rates and packages are on</span> <a href="https://collabstr.com/dylagiraldo" target="_blank" rel="noopener">Collabstr</a>.</p>
+  </div>
+</section>
+
+<section class="panel" id="panel-contact" role="tabpanel" aria-labelledby="tab-contact" tabindex="0" hidden>
+  <div class="wrap">
+    <p class="sec-kicker">07</p>
+    <p class="contact-big"><span data-en="Let us talk about" data-es="Hablemos de">Let us talk about</span> <span class="serif" data-en="your next project." data-es="tu próximo proyecto.">your next project.</span></p>
+    <p class="contact-sub" data-en="For casting and professional enquiries, contact Lady Giraldo directly by email. On social media, find her as Dyla Giraldo." data-es="Para casting y consultas profesionales, contacto directo con Lady Giraldo por correo. En redes la encuentras como Dyla Giraldo.">For casting and professional enquiries, contact Lady Giraldo directly by email. On social media, find her as Dyla Giraldo.</p>
+    <a class="contact-mail" href="mailto:ladygiraldo.actress@gmail.com">ladygiraldo.actress@gmail.com</a>
+    <div class="hero-actions">
+      <a class="btn btn-solid" href="mailto:ladygiraldo.actress@gmail.com" data-en="Send an email" data-es="Escribir un correo">Send an email</a>
+      <a class="btn btn-ghost" href="https://collabstr.com/dylagiraldo" target="_blank" rel="noopener">Collabstr</a>
+    </div>
+    <div class="socials">
+      <a class="social" href="https://www.instagram.com/dylagiraldo/" target="_blank" rel="noopener">
+        <b>Instagram ↗</b><span>@dylagiraldo</span>
+      </a>
+      <a class="social" href="https://www.tiktok.com/@dylagiraldo8" target="_blank" rel="noopener">
+        <b>TikTok ↗</b><span>@dylagiraldo8</span>
+      </a>
+      <a class="social" href="https://www.youtube.com/@dylagiraldo" target="_blank" rel="noopener">
+        <b>YouTube ↗</b><span>@dylagiraldo</span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span data-en="Lady Giraldo · Actress" data-es="Lady Giraldo · Actriz">Lady Giraldo · Actress</span>
+    <span data-en="Film, television and commercials, in English and Spanish" data-es="Cine, televisión y comerciales, en inglés y español">Film, television and commercials, in English and Spanish</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" data-aria-en="Photo viewer" data-aria-es="Visor de fotos" aria-label="Photo viewer" hidden>
+  <img id="lightbox-img" src="assets/a78.jpeg" alt="">
+  <p class="lightbox-cap" id="lightbox-cap"></p>
+  <div class="lightbox-bar">
+    <button type="button" id="lightbox-prev" data-en="Previous" data-es="Anterior">Previous</button>
+    <button type="button" id="lightbox-close" data-en="Close" data-es="Cerrar">Close</button>
+    <button type="button" id="lightbox-next" data-en="Next" data-es="Siguiente">Next</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  var lang = "en";
+  var meta = {
+    en: {
+      title: "Lady Giraldo · Actress",
+      description: "Acting portfolio of Lady Giraldo, bilingual actress in English and Spanish, Los Angeles local hire. Reel, headshots, credits, organic creator work and contact for casting and brands."
+    },
+    es: {
+      title: "Lady Giraldo · Actriz",
+      description: "Portafolio de actuación de Lady Giraldo, actriz bilingüe en inglés y español, local hire en Los Ángeles. Reel, headshots, créditos, trabajo como creadora orgánica y contacto para casting y marcas."
+    }
+  };
+
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  var panels = {};
+  tabs.forEach(function (tab) {
+    panels[tab.getAttribute("data-tab")] = document.getElementById(tab.getAttribute("aria-controls"));
+  });
+  var reel = document.getElementById("reel-video");
+
+  function activateTab(name, options) {
+    options = options || {};
+    if (!panels[name]) name = "acting";
+    tabs.forEach(function (tab) {
+      var selected = tab.getAttribute("data-tab") === name;
+      tab.setAttribute("aria-selected", selected ? "true" : "false");
+      tab.tabIndex = selected ? 0 : -1;
+      panels[tab.getAttribute("data-tab")].hidden = !selected;
+    });
+    document.querySelectorAll("video").forEach(function (video) {
+      if (!video.paused) video.pause();
+    });
+    if (options.updateHash !== false && window.history && history.replaceState) {
+      history.replaceState(null, "", "#" + name);
+    }
+    if (options.scroll) {
+      var bar = document.querySelector(".tabbar");
+      var y = bar.getBoundingClientRect().top + window.pageYOffset - 64;
+      window.scrollTo({ top: Math.max(y, 0), behavior: "smooth" });
+    }
+    if (options.focus) {
+      document.getElementById("tab-" + name).focus();
+    }
+  }
+
+  tabs.forEach(function (tab, index) {
+    tab.addEventListener("click", function () {
+      activateTab(tab.getAttribute("data-tab"), { scroll: true });
+    });
+    tab.addEventListener("keydown", function (event) {
+      var next = null;
+      if (event.key === "ArrowRight") next = tabs[(index + 1) % tabs.length];
+      if (event.key === "ArrowLeft") next = tabs[(index - 1 + tabs.length) % tabs.length];
+      if (event.key === "Home") next = tabs[0];
+      if (event.key === "End") next = tabs[tabs.length - 1];
+      if (next) {
+        event.preventDefault();
+        activateTab(next.getAttribute("data-tab"), { focus: true });
+      }
+    });
+  });
+
+  document.querySelectorAll("video").forEach(function (video) {
+    video.addEventListener("play", function () {
+      document.querySelectorAll("video").forEach(function (other) {
+        if (other !== video && !other.paused) other.pause();
+      });
+    });
+  });
+
+  document.querySelectorAll("[data-open-tab]").forEach(function (el) {
+    el.addEventListener("click", function (event) {
+      event.preventDefault();
+      activateTab(el.getAttribute("data-open-tab"), { scroll: true });
+      if (el.getAttribute("data-play-reel") && reel) {
+        var attempt = reel.play();
+        if (attempt && attempt.catch) attempt.catch(function () {});
+      }
+    });
+  });
+
+  /* Lightbox */
+  var photoButtons = Array.prototype.slice.call(document.querySelectorAll(".photo-btn"));
+  var lightbox = document.getElementById("lightbox");
+  var lightboxImg = document.getElementById("lightbox-img");
+  var lightboxCap = document.getElementById("lightbox-cap");
+  var currentPhoto = 0;
+  var lastFocus = null;
+
+  function showPhoto(index) {
+    currentPhoto = (index + photoButtons.length) % photoButtons.length;
+    var button = photoButtons[currentPhoto];
+    var img = button.querySelector("img");
+    lightboxImg.src = button.getAttribute("data-photo");
+    lightboxImg.alt = img.getAttribute("data-alt-" + lang) || img.alt;
+    lightboxCap.textContent = button.getAttribute("data-cap-" + lang) || "";
+  }
+  function openLightbox(index) {
+    lastFocus = document.activeElement;
+    showPhoto(index);
+    lightbox.hidden = false;
+    document.body.style.overflow = "hidden";
+    document.getElementById("lightbox-close").focus();
+  }
+  function closeLightbox() {
+    lightbox.hidden = true;
+    document.body.style.overflow = "";
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  photoButtons.forEach(function (button, index) {
+    button.addEventListener("click", function () { openLightbox(index); });
+  });
+  document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+  document.getElementById("lightbox-prev").addEventListener("click", function () { showPhoto(currentPhoto - 1); });
+  document.getElementById("lightbox-next").addEventListener("click", function () { showPhoto(currentPhoto + 1); });
+  lightbox.addEventListener("click", function (event) {
+    if (event.target === lightbox) closeLightbox();
+  });
+  document.addEventListener("keydown", function (event) {
+    if (lightbox.hidden) return;
+    if (event.key === "Escape") closeLightbox();
+    if (event.key === "ArrowLeft") showPhoto(currentPhoto - 1);
+    if (event.key === "ArrowRight") showPhoto(currentPhoto + 1);
+  });
+
+  /* Language */
+  function setLanguage(nextLang) {
+    lang = nextLang;
+    document.documentElement.lang = lang;
+    document.title = meta[lang].title;
+    var description = document.querySelector('meta[name="description"]');
+    if (description) description.setAttribute("content", meta[lang].description);
+    document.querySelectorAll("[data-en][data-es]").forEach(function (el) {
+      el.innerHTML = el.getAttribute("data-" + lang);
+    });
+    document.querySelectorAll("[data-alt-en][data-alt-es]").forEach(function (el) {
+      el.setAttribute("alt", el.getAttribute("data-alt-" + lang));
+    });
+    document.querySelectorAll("[data-aria-en][data-aria-es]").forEach(function (el) {
+      el.setAttribute("aria-label", el.getAttribute("data-aria-" + lang));
+    });
+    document.querySelectorAll(".lang-toggle button").forEach(function (button) {
+      button.setAttribute("aria-pressed", button.getAttribute("data-lang") === lang ? "true" : "false");
+    });
+    if (!lightbox.hidden) showPhoto(currentPhoto);
+  }
+  document.querySelectorAll(".lang-toggle button").forEach(function (button) {
+    button.addEventListener("click", function () {
+      setLanguage(button.getAttribute("data-lang"));
+    });
+  });
+
+  setLanguage("en");
+  var initial = (window.location.hash || "").replace("#", "");
+  if (panels[initial]) {
+    activateTab(initial, { updateHash: false, scroll: true });
+  } else {
+    activateTab("acting", { updateHash: false });
+  }
+})();
+</script>
+</body>
+</html>
